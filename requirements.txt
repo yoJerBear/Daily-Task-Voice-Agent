@@ -1,0 +1,5 @@
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+livekit-agents>=1.0.0
+livekit-plugins-silero>=1.0.0
+livekit-plugins-turn-detector>=1.0.0

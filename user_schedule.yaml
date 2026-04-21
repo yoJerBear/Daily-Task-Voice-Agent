@@ -1,0 +1,14 @@
+# Your day — edit this file whenever your meetings change.
+# Times are 24-hour, local timezone (same as your PC clock).
+#
+# Optional fields per row:
+#   recurring: true | false   (default false)
+#   notes: "short note"      (optional)
+#
+# The voice and console agents read this file on each run (no API keys needed).
+
+meetings:
+  - title: Team Sync
+    start: "09:00"
+    end: "09:30"
+    recurring: true
